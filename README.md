@@ -276,4 +276,8 @@ To rebuild the results file for the “How we tested” tab from the committed h
 
 The pipeline (Python 3.11 or newer) needs the Synthea download described in [`pipeline/data/README.md`](https://github.com/blueslick/Handover/blob/main/pipeline/data/README.md), and an Anthropic API key to make new model calls.
 
+## Copyright
+
+Copyright (c) 2026 Daniel Tan Sheng Jie, Abby Tan Yi Pei and Theo Keat Yeong. All Rights Reserved. This project is not open source: you may view it on GitHub, but you may not copy, change or share the code outside GitHub without our written permission. Third-party data and tools keep their own licences (see [`docs/sources.md`](https://github.com/blueslick/Handover/blob/main/docs/sources.md)). The full notice is in [`LICENSE`](https://github.com/blueslick/Handover/blob/main/LICENSE).
+
 ***This project is a prototype and is not medical advice.***
